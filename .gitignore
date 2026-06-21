@@ -1,0 +1,28 @@
+# VNTR Annotation Project — .gitignore
+
+# Temporary / intermediate files (can be regenerated)
+tmp/
+
+# Large reference BED files (>100MB each, regenerate via pipeline)
+ref/exons_sorted.bed
+ref/introns_sorted.bed
+ref/promoters_sorted.bed
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Pickle files (intermediate, regeneratable)
+*.pkl
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
